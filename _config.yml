@@ -82,14 +82,15 @@ content:
   - title: Publications
     layout: text
     content: | # this will include new lines to allow paragraphs
-       - **CaTS: Core-Attribute-Based Framework for Web-Scale Object-Centered Table Search and Retrieval**
-        
+      - **CaTS: Core-Attribute-Based Framework for Web-Scale Object-Centered Table Search and Retrieval**
+      
         Chutian Jiang, **Todor Ivanov**, Anna Pyayt, Michael Gubanov
-         
+        
         *To appear in SIGMOD 2027, June 13–18, Huntington Beach, CA, USA, 2027*
       - **Fusion.BiTab: Scalable Integration of Bi-dimensional Tables**
-        
+      
         Sai Ganesh Akula^, **Todor Ivanov^**, Gyanendra Shrestha^, Anna Pyayt, Michael Gubanov (^ Equal contribution)
+        
         *To appear in WSDM 2027, February 15–19, Hong Kong, China, 2027*
       - **[Hemolix. TabGen: Optimized Table Generation from Documents](https://aclanthology.org/2026.acl-industry.73/){:target="_blank"}**
         
