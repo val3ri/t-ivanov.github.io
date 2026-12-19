@@ -104,9 +104,14 @@ content:
         *In SIGMOD Companion 2026,(pp. 54-57).*
       - **[Scalable tabular hierarchical metadata classification in heterogeneous structured large-scale datasets using contrastive learning](https://ieeexplore.ieee.org/abstract/document/11113052/){:target="_blank"}**
         
-        Bhimesh Kandibedala, Gyanendra Shrestha, Anna Pyayt, **Todor Ivanov**, Michael Gubanov,
+        Bhimesh Kandibedala, Gyanendra Shrestha, Anna Pyayt, **Todor Ivanov**, Michael Gubanov
         
         *In 2025 IEEE 41st International Conference on Data Engineering (ICDE) (pp. 1841-1854). IEEE.*
+      - **[AI benchmarks and datasets for LLM evaluation](https://arxiv.org/pdf/2412.01020?){:target="_blank"}**
+        
+        **Todor Ivanov** and Valeri Penchev
+        
+        *Technical Report for AI Safety Bulgaria*
       - **[Big Data and AI Pipeline Framework: Technology Analysis from a Benchmarking Perspective](https://link.springer.com/chapter/10.1007/978-3-030-78307-5_4){:target="_blank"}**
       
         Arne Berre, Aphrodite Tsalgatidou, Chiara Francalanci, **Todor Ivanov**, Tomas Pariente-Lobo,
